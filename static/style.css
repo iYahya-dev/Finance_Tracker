@@ -1,0 +1,209 @@
+/* Finance Tracker UI overrides (Bootstrap 5) */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Base styles */
+body {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #1e293b;
+    font-size: 15px;
+}
+
+/* Top navigation */
+.topnav {
+    background: #1e293b;
+    padding: 0 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 56px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.topnav .brand {
+    color: #fff;
+    font-weight: 700;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.topnav .nav-links {
+    display: flex;
+    gap: 4px;
+}
+
+.topnav .nav-links a {
+    color: rgba(255,255,255,0.65);
+    text-decoration: none;
+    font-size: 13.5px;
+    padding: 6px 12px;
+    border-radius: 6px;
+}
+
+.topnav .nav-links a:hover,
+.topnav .nav-links a.active {
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+}
+
+/* Layout */
+.page-wrap {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 36px 20px 60px;
+}
+
+h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+/* Cards */
+.card {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+    background: #fff;
+}
+
+/* Alerts */
+.alert {
+    border-radius: 8px;
+    font-size: 14px;
+    padding: 12px 16px;
+}
+
+.alert-danger { background: #fef2f2; color: #991b1b; }
+.alert-info   { background: #eff6ff; color: #1e40af; }
+.alert-success{ background: #f0fdf4; color: #166534; }
+
+/* Forms */
+.form-label {
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.form-control {
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    padding: 9px 12px;
+}
+
+.form-control:focus {
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
+    outline: none;
+}
+
+/* Buttons */
+.btn-primary {
+    background: #6366f1;
+    border-color: #6366f1;
+    font-weight: 600;
+    padding: 9px 20px;
+    border-radius: 8px;
+}
+
+.btn-primary:hover {
+    background: #4f46e5;
+}
+
+.btn-secondary {
+    border: 1.5px solid #d1d5db;
+    border-radius: 8px;
+    padding: 9px 18px;
+}
+
+.btn-secondary:hover {
+    background: #f3f4f6;
+}
+
+.btn-danger {
+    font-size: 12px;
+    padding: 5px 12px;
+}
+
+/* Navigation cards */
+.nav-card {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 20px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.nav-card:hover {
+    border-color: #6366f1;
+}
+
+/* Dashboard stats */
+.stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.stat-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.stat-card .stat-value {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.stat-income  .stat-value { color: #059669; }
+.stat-expense .stat-value { color: #dc2626; }
+.stat-savings .stat-value { color: #6366f1; }
+
+/* Table */
+.table {
+    font-size: 14px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e2e8f0;
+}
+
+.table thead th {
+    background: #f8fafc;
+    font-size: 11.5px;
+    text-transform: uppercase;
+}
+
+.table tbody td {
+    padding: 12px 16px;
+}
+
+/* Budget status */
+.status-ok,
+.status-warning,
+.status-exceeded,
+.status-none {
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 20px;
+}
+
+.status-ok       { background: #dcfce7; color: #166534; }
+.status-warning  { background: #fef9c3; color: #854d0e; }
+.status-exceeded { background: #fee2e2; color: #991b1b; }
+.status-none     { background: #f1f5f9; color: #475569; }
+
+/* Responsive */
+@media (max-width: 600px) {
+    .stat-row { grid-template-columns: 1fr; }
+    .topnav .nav-links { display: none; }
+}
